@@ -1,0 +1,4 @@
+edit_frames/
+__pycache__/
+kie_out/
+*.pyc
