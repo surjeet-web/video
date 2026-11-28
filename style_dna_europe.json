@@ -1,0 +1,39 @@
+[
+  {
+    "file": "new_upload.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "palette": [
+      {
+        "hex": "#5B3C2F",
+        "share": 0.227
+      },
+      {
+        "hex": "#23150F",
+        "share": 0.226
+      },
+      {
+        "hex": "#99684B",
+        "share": 0.169
+      },
+      {
+        "hex": "#CE9A76",
+        "share": 0.157
+      },
+      {
+        "hex": "#D5C0B6",
+        "share": 0.148
+      },
+      {
+        "hex": "#666973",
+        "share": 0.073
+      }
+    ],
+    "mean_saturation_0_255": 110.1,
+    "mean_value_0_255": 128.8,
+    "contrast_std": 62.1,
+    "mean_hue_deg": 56.2
+  }
+]

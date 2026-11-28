@@ -1,0 +1,113 @@
+[
+  {
+    "file": "ref_india2026_mosaic.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "palette": [
+      {
+        "hex": "#1C120E",
+        "share": 0.269
+      },
+      {
+        "hex": "#794334",
+        "share": 0.204
+      },
+      {
+        "hex": "#2F3443",
+        "share": 0.179
+      },
+      {
+        "hex": "#D67B45",
+        "share": 0.133
+      },
+      {
+        "hex": "#D7BFC3",
+        "share": 0.109
+      },
+      {
+        "hex": "#8E8399",
+        "share": 0.106
+      }
+    ],
+    "mean_saturation_0_255": 123.5,
+    "mean_value_0_255": 117.5,
+    "contrast_std": 61.4,
+    "mean_hue_deg": 124.1
+  },
+  {
+    "file": "ref_thenandnow.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "palette": [
+      {
+        "hex": "#19120F",
+        "share": 0.295
+      },
+      {
+        "hex": "#4B3329",
+        "share": 0.236
+      },
+      {
+        "hex": "#8C573A",
+        "share": 0.156
+      },
+      {
+        "hex": "#D09369",
+        "share": 0.134
+      },
+      {
+        "hex": "#7C787C",
+        "share": 0.092
+      },
+      {
+        "hex": "#D7C9BE",
+        "share": 0.088
+      }
+    ],
+    "mean_saturation_0_255": 117.0,
+    "mean_value_0_255": 109.1,
+    "contrast_std": 61.9,
+    "mean_hue_deg": 73.6
+  },
+  {
+    "file": "ref_india2026_mosaic.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "palette": [
+      {
+        "hex": "#1B120E",
+        "share": 0.261
+      },
+      {
+        "hex": "#79402E",
+        "share": 0.186
+      },
+      {
+        "hex": "#303341",
+        "share": 0.184
+      },
+      {
+        "hex": "#D77C45",
+        "share": 0.129
+      },
+      {
+        "hex": "#CFBAC1",
+        "share": 0.128
+      },
+      {
+        "hex": "#867789",
+        "share": 0.112
+      }
+    ],
+    "mean_saturation_0_255": 123.5,
+    "mean_value_0_255": 117.5,
+    "contrast_std": 61.4,
+    "mean_hue_deg": 124.1
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "file": "upload3_1.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "palette": [
+      {
+        "hex": "#1C120E",
+        "share": 0.269
+      },
+      {
+        "hex": "#794334",
+        "share": 0.204
+      },
+      {
+        "hex": "#2F3443",
+        "share": 0.179
+      },
+      {
+        "hex": "#D67B45",
+        "share": 0.133
+      },
+      {
+        "hex": "#D7BFC3",
+        "share": 0.109
+      },
+      {
+        "hex": "#8E8399",
+        "share": 0.106
+      }
+    ],
+    "mean_saturation_0_255": 123.5,
+    "mean_value_0_255": 117.5,
+    "contrast_std": 61.4,
+    "mean_hue_deg": 124.1
+  },
+  {
+    "file": "upload3_2.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "palette": [
+      {
+        "hex": "#19120F",
+        "share": 0.295
+      },
+      {
+        "hex": "#4B3329",
+        "share": 0.236
+      },
+      {
+        "hex": "#8C573A",
+        "share": 0.156
+      },
+      {
+        "hex": "#D09369",
+        "share": 0.134
+      },
+      {
+        "hex": "#7C787C",
+        "share": 0.092
+      },
+      {
+        "hex": "#D7C9BE",
+        "share": 0.088
+      }
+    ],
+    "mean_saturation_0_255": 117.0,
+    "mean_value_0_255": 109.1,
+    "contrast_std": 61.9,
+    "mean_hue_deg": 73.6
+  },
+  {
+    "file": "upload3_3.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "palette": [
+      {
+        "hex": "#241610",
+        "share": 0.237
+      },
+      {
+        "hex": "#5E3F31",
+        "share": 0.234
+      },
+      {
+        "hex": "#9B6A4D",
+        "share": 0.17
+      },
+      {
+        "hex": "#D19C77",
+        "share": 0.152
+      },
+      {
+        "hex": "#D5C1B7",
+        "share": 0.142
+      },
+      {
+        "hex": "#686E7B",
+        "share": 0.064
+      }
+    ],
+    "mean_saturation_0_255": 110.1,
+    "mean_value_0_255": 128.8,
+    "contrast_std": 62.1,
+    "mean_hue_deg": 56.2
+  }
+]

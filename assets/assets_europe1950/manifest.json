@@ -1,0 +1,256 @@
+{
+  "source": "refs/new_upload.png",
+  "grid": "5x5",
+  "assets": [
+    {
+      "file": "ASSET_new_upload_r01c01.png",
+      "row": 1,
+      "col": 1,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r01c02.png",
+      "row": 1,
+      "col": 2,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r01c03.png",
+      "row": 1,
+      "col": 3,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r01c04.png",
+      "row": 1,
+      "col": 4,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r01c05.png",
+      "row": 1,
+      "col": 5,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r02c01.png",
+      "row": 2,
+      "col": 1,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r02c02.png",
+      "row": 2,
+      "col": 2,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r02c03.png",
+      "row": 2,
+      "col": 3,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r02c04.png",
+      "row": 2,
+      "col": 4,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r02c05.png",
+      "row": 2,
+      "col": 5,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r03c01.png",
+      "row": 3,
+      "col": 1,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r03c02.png",
+      "row": 3,
+      "col": 2,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r03c03.png",
+      "row": 3,
+      "col": 3,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r03c04.png",
+      "row": 3,
+      "col": 4,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r03c05.png",
+      "row": 3,
+      "col": 5,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r04c01.png",
+      "row": 4,
+      "col": 1,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r04c02.png",
+      "row": 4,
+      "col": 2,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r04c03.png",
+      "row": 4,
+      "col": 3,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r04c04.png",
+      "row": 4,
+      "col": 4,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r04c05.png",
+      "row": 4,
+      "col": 5,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r05c01.png",
+      "row": 5,
+      "col": 1,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r05c02.png",
+      "row": 5,
+      "col": 2,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r05c03.png",
+      "row": 5,
+      "col": 3,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r05c04.png",
+      "row": 5,
+      "col": 4,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    },
+    {
+      "file": "ASSET_new_upload_r05c05.png",
+      "row": 5,
+      "col": 5,
+      "size": [
+        240,
+        240
+      ],
+      "method": "none"
+    }
+  ]
+}
